@@ -76,13 +76,7 @@ tugas2-vue-ut/
 
 ---
 
-## 👨‍💻 Author
-**Nama:** DIMAS RIFALDI  
-**NIM:** 054563432  
-**UPBJJ:** Universitas Terbuka  
-**Mata Kuliah:** Pemrograman Berbasis Web (Tugas Praktik 2)
 
----
 <p align="center">
   <i>"Menuju Digitalisasi Pendidikan Tinggi Terbuka dan Jarak Jauh."</i><br>
   <strong>© 2026 Universitas Terbuka</strong>
